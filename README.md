@@ -1,4 +1,4 @@
-# Kiko Viewer
+# Kiko Viewer （只今準備中/Coming soon）
 
 [日本語](#japanese) | [English](#english)
 
