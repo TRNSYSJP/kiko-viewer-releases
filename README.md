@@ -39,12 +39,22 @@ Kiko Viewer は、地図で選んだ日本の地点の、1 時間ごとの気象
 ### インストール
 
 1. `KikoViewer-Setup-<版>.exe` を実行します。管理者の権限は要りません。
-2. 画面に従ってインストールします。ログインしているユーザーの分だけインストールします。インストール先の既定は `%LOCALAPPDATA%\Programs\Kiko Viewer` です。
-3. **追加タスクの選択** の画面に、この PC で見つかった AI アプリのチェックボックスが出ます。チェックを付けた AI アプリに MCP サーバーを登録します。あとからアプリの **AI アプリに接続** で登録することもできます。
+2. **使用許諾契約書の同意** の画面で、使用許諾（[利用条件](#利用条件)）を読み、**同意する** を選んで **次へ** を押します。同意しないとインストールできません。この画面はインストールのたびに出ます（上書きでインストールするときや、アプリから新しい版にするときも）。そのため、画面を出さないインストール（`/SILENT`・`/VERYSILENT`）はできません。
+3. 画面に従ってインストールします。ログインしているユーザーの分だけインストールします。インストール先の既定は `%LOCALAPPDATA%\Programs\Kiko Viewer` です。
+4. **追加タスクの選択** の画面に、この PC で見つかった AI アプリのチェックボックスが出ます。チェックを付けた AI アプリに MCP サーバーを登録します。あとからアプリの **AI アプリに接続** で登録することもできます。
 
 - インストーラーにはコード署名をしていないため、「Windows によって PC が保護されました」（Windows SmartScreen）と表示されることがあります。そのときは **詳細情報** を押し、**実行** を押してください。
 - 新しい版にするときは、新しいインストーラーをそのまま実行します（上書きでインストールします。先にアンインストールする必要はありません）。
 - アンインストールは、Windows の **設定** の **アプリ** で **Kiko Viewer** を選んで行います。
+
+### 利用条件
+
+Kiko Viewer（アプリ、MCP サーバー、インストーラー、マニュアルなど）は、株式会社クアトロの使用許諾契約（使用許諾）に従って使えます。商用・個人の利用を問わず、無償で使えます。使用許諾は日本語の文が正本で、英語の文は参考の訳です。
+
+- [使用許諾（日本語、正本）](EULA.ja.txt)
+- [使用許諾（英語、参考の訳）](EULA.en.txt)
+
+配布についての要点です。会社などの団体は、インストーラーを組織の中で配り、組織の中の人に使わせることができます。組織の外の人には、インストーラーやインストールしたファイルを配らず、このリポジトリの [Releases](https://github.com/TRNSYSJP/kiko-viewer-releases/releases) を案内してください。ここに書いたのは一部です。ほかに禁止していることや、保証・責任の扱いなども書いてあるので、使う前に全文を読んでください。
 
 ### 気象データ
 
@@ -68,7 +78,7 @@ Kiko Viewer は、地図で選んだ日本の地点の、1 時間ごとの気象
 - 地図は国土地理院の地理院タイルです。
 - アプリが使っている ArcClimate、地図、データ、ライブラリのライセンスと出典は、アプリの **バージョン情報** の **ライセンスと出典** と、インストール先のフォルダーの `THIRD-PARTY-NOTICES.txt` で確かめられます。
 
-Copyright © 2026 quattro corporate design. All rights reserved.
+Copyright © 2026 株式会社クアトロ All rights reserved.
 
 ---
 
@@ -109,12 +119,22 @@ The manual (HTML, English and Japanese) is installed with the application, and o
 ### Installation
 
 1. Run `KikoViewer-Setup-<version>.exe`. Administrator rights are not required.
-2. Follow the instructions on the screen. The application is installed only for the signed-in user. The default installation folder is `%LOCALAPPDATA%\Programs\Kiko Viewer`.
-3. On the **Select Additional Tasks** screen, check boxes are shown for the AI apps found on the PC. The MCP server is registered with the selected AI apps. You can also register it later with **AI apps** in the application.
+2. On the **License Agreement** screen, read the license agreement (see [Terms of use](#terms-of-use)), select **I accept the agreement**, and click **Next**. You cannot install without accepting it. This screen appears at every installation (also when you install over the current version and when you update from the application). For this reason, you cannot install without screens (`/SILENT` or `/VERYSILENT`).
+3. Follow the instructions on the screen. The application is installed only for the signed-in user. The default installation folder is `%LOCALAPPDATA%\Programs\Kiko Viewer`.
+4. On the **Select Additional Tasks** screen, check boxes are shown for the AI apps found on the PC. The MCP server is registered with the selected AI apps. You can also register it later with **AI apps** in the application.
 
 - The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info**, and then **Run anyway**.
 - To update to a new version, just run the new installer. It installs over the current version, and you do not need to uninstall first.
 - To uninstall, select **Kiko Viewer** in **Apps** in Windows Settings.
+
+### Terms of use
+
+Kiko Viewer (the application, the MCP server, the installer, the manual and so on) can be used under the license agreement of quattro corporate design Co., Ltd. It is free of charge for both commercial and personal use. The Japanese text of the license agreement is the original, and the English text is a reference translation.
+
+- [License agreement (Japanese, original)](EULA.ja.txt)
+- [License agreement (English, reference translation)](EULA.en.txt)
+
+The main points about distribution: a company or other organization may distribute the installer within the organization and let its members use the application. Do not give the installer or the installed files to anyone outside your organization; point them to the [Releases](https://github.com/TRNSYSJP/kiko-viewer-releases/releases) of this repository instead. This is only part of the agreement. It also has other prohibitions and terms on warranties and liability, so read the full text before you use the application.
 
 ### Weather data
 
@@ -138,4 +158,4 @@ JMA content can be used under the [Public Data License (Version 1.0)](https://ww
 - The map is GSI Tiles of the Geospatial Information Authority of Japan.
 - The licenses and attributions of ArcClimate, the maps, the data and the libraries used by the application are shown in **About > Licenses and attributions**, and in `THIRD-PARTY-NOTICES.txt` in the installation folder.
 
-Copyright © 2026 quattro corporate design. All rights reserved.
+Copyright © 2026 quattro corporate design Co., Ltd. All rights reserved.

@@ -1,0 +1,138 @@
+﻿Kiko Viewer License Agreement
+
+Version 1 (December 21, 2026)
+
+This License Agreement (this "Agreement") sets out the terms between quattro corporate design Co., Ltd. ("we", "us" or "our") and you for using "Kiko Viewer" provided by us. Please read this Agreement before you install or use the Software.
+
+Article 1 (Definitions)
+
+In this Agreement:
+
+(1) "Software" means the software that we provide under the name "Kiko Viewer" together with this Agreement (including updates that we provide together with this Agreement), including the application (KikoViewer.exe), the MCP server (KikoMcp.exe), the installer, the manual and other accompanying documents and data, but excluding the Third-Party Materials defined in Article 6.
+(2) "You" means the individual, corporation or other organization that agrees to this Agreement and uses the Software.
+(3) "Members of Your Organization" means, if you are a corporation or other organization, your officers, employees and other persons who work for you under your direction and supervision.
+(4) "Output" means weather data files (CSV, EPW, TRNSYS .99 and others), charts, tables, values and other results that you create with the Software.
+(5) "Consumer" means a consumer as defined in Article 2(1) of the Consumer Contract Act of Japan (an individual, except when the individual becomes a party to this Agreement as a business or for the purpose of a business).
+
+Article 2 (Acceptance)
+
+1. You agree to this Agreement when you choose to accept this Agreement shown on the license page of the installer of the Software. If you do not agree, you may not install or use the Software.
+2. A person who accepts this Agreement on behalf of a corporation or other organization represents to us that the person has the authority to accept this Agreement on its behalf. When a person with that authority accepts this Agreement on behalf of the organization, that organization is "you", and Members of Your Organization may use the Software in accordance with Article 3(2).
+3. The installer of the Software shows the license page and asks for your agreement every time you install the Software (including when the update function of the Software installs an update). When you install an update, the license agreement that comes with that update applies. If you do not agree to the license agreement that comes with an update, you cannot install that update, but you may continue using, under the license agreement that came with that version, the version that you have already obtained.
+
+Article 3 (License)
+
+1. Subject to this Agreement, we grant you a free-of-charge, non-exclusive, non-transferable and non-sublicensable right to use the Software, for both commercial and non-commercial purposes.
+2. You may install the Software with our installer (unmodified) on any number of computers that you manage and use it. If you are an organization, you may distribute our installer within your organization (including distribution over your internal network) and let Members of Your Organization install and use the Software. You shall ensure that Members of Your Organization comply with this Agreement.
+
+Article 4 (Ownership)
+
+1. The copyright and other intellectual property rights in the Software belong to us (or, for the Third-Party Materials, to their respective owners). This Agreement grants you only the right to use the Software and does not transfer any of those rights to you.
+2. This Agreement does not grant you any right to use the name "Kiko Viewer" or its icons or logos. However, you may use the name to indicate that you used the Software, for example to show the source of the Output.
+3. All rights not expressly granted in this Agreement are reserved by us.
+
+Article 5 (Prohibited acts)
+
+You shall not:
+
+(1) distribute, sell, rent, lend or transfer the Software (including the installer and the installed files) to any third party (if you are an organization, excluding Members of Your Organization; the same applies in the next item), including by making it available on a website or on media. When you introduce the Software to a third party, please give them the link to the official release page (https://github.com/TRNSYSJP/kiko-viewer-releases/releases , or the new page if we change it);
+(2) provide the Software as a service that third parties can use (for example, a web service that incorporates the Software, or letting third parties use the Software through the MCP server). Work that uses the Output (Article 7) is not restricted by this item;
+(3) modify, adapt, reverse engineer, decompile or disassemble the Software, except as permitted by law;
+(4) install the Software without choosing to accept on the license page of our installer, or use the Software installed in that way (including copying or extracting the files of the Software and placing them on a computer, creating other computers by copying the contents of a computer on which the Software is installed, and creating another installer from the files of the Software), except when you make a backup of a computer on which the Software is installed and restore, from that backup, that computer or a computer that replaces it because of a failure or similar reason;
+(5) remove or alter any copyright notice, attribution or other notice in the Software;
+(6) present the Software or the Output as if it were created or endorsed by the Building Research Institute, the Japan Meteorological Agency, the Geospatial Information Authority of Japan or any other third party, or as if its content were guaranteed by us;
+(7) place an excessive load on the services that the Software communicates with (Article 11); or
+(8) in connection with the use of the Software or the Output, violate any law or public order and morals, or infringe the rights of us or any third party.
+
+Article 6 (Third-party software, data and services)
+
+1. The Software is provided together with software owned by third parties (ArcClimate, libraries and others), and uses data and services of third parties (data of the Japan Meteorological Agency, GSI Tiles of the Geospatial Information Authority of Japan and others) (collectively, "Third-Party Materials").
+2. The Third-Party Materials are subject to their own licenses or terms of use. This Agreement does not restrict any right granted to you by those licenses or terms of use, and if this Agreement differs from them, they prevail for the Third-Party Materials.
+3. The list, licenses and attributions of the Third-Party Materials are shown in About > Licenses and attributions of the Software and in THIRD-PARTY-NOTICES.txt in the installation folder.
+4. The Software is not created or endorsed by the developers of ArcClimate (ArcClimate Development Team), the Building Research Institute, the Japan Meteorological Agency or the Geospatial Information Authority of Japan.
+
+Article 7 (Output)
+
+1. We claim no rights in the Output. Subject to paragraphs 2 and 3 of this Article, you may use the Output freely, including for commercial purposes (for example, design, reports, papers, consulting and calculations in other software). You may continue to use the Output created before this Agreement terminates even after it terminates.
+2. The Output includes data processed from data of the Japan Meteorological Agency, the Geospatial Information Authority of Japan and others. When you use or publish the Output, follow the terms of use of the original data (the Public Data License (Version 1.0) of the Japan Meteorological Agency, the GSI Content Terms of Use and others) and state the source and that the data has been processed. Examples are given in the manual and in Licenses and attributions.
+3. Do not remove the attributions that the Software puts in charts.
+4. When you publish the Output, we would appreciate it if you mention that it was created with the Software (for example, "Created with Kiko Viewer"). This is a request, not an obligation.
+
+Article 8 (Nature of the results)
+
+The Software and the Output have the following characteristics, and you shall use them with an understanding of these:
+
+(1) The weather data is an estimate created by ArcClimate by correcting data of the Meso-Scale Model (MSM) of the Japan Meteorological Agency for elevation and interpolating it spatially. It is not observed data and may differ from the actual weather.
+(2) Heating and cooling periods, the hottest and coldest days, and other aggregations and judgments are reference values derived from temperature and other data by specific methods.
+(3) The elevation of locations, horizons, terrain sections and views of the surrounding terrain are calculated from elevation data, contain errors, and do not include buildings, trees or other objects.
+(4) Explanations, judgments or values that an AI application presents through the MCP server may contain errors caused by the AI application or the AI service.
+(5) You are responsible for judging compliance with laws and standards (such as energy efficiency standards for buildings) and for design, construction, selection of equipment and other decisions that use the Output. Where necessary, verify them with official data and procedures.
+
+Article 9 (Disclaimer of warranties)
+
+We provide the Software (including the Third-Party Materials defined in Article 6) and the Output "as is" and make no warranty as to their accuracy, completeness, usefulness, fitness for a particular purpose, non-infringement of third-party rights, absence of defects or continued availability. However, Article 8, this Article and Article 12(1) do not exclude our liability for damages beyond the scope set out in Article 10.
+
+Article 10 (Limitation of liability)
+
+1. Except in the case of willful misconduct or gross negligence by us, our representatives, or other persons used by us, we are not liable for any damage caused to you by using or being unable to use the Software (including the Third-Party Materials defined in Article 6; the same applies in this Article) or by using the Output. However, if you are a Consumer, this paragraph does not apply, and the following paragraph applies instead.
+2. If you are a Consumer, or if the preceding paragraph is not effective, our liability for the damage described in the preceding paragraph (damage caused to you by using or being unable to use the Software or by using the Output) that results from our breach of obligations or from a tort we commit in performing this Agreement, in either case due to negligence (excluding gross negligence) by us, our representatives, or other persons used by us, is limited to direct and ordinary damage actually incurred by you, up to a total of 10,000 yen for each of you for damage arising from the same cause.
+
+Article 11 (Communication and information)
+
+1. The Software communicates with the following external services to work:
+   (1) servers of the Geospatial Information Authority of Japan, to get map images and elevation data;
+   (2) the distribution site of the ArcClimate basic dataset, to create weather data (ArcClimate provided together with the Software communicates); and
+   (3) GitHub, to check for new versions and to download updates (this can be turned off in the settings).
+2. In these communications, your IP address, the User-Agent and other information that normally accompanies communication, and the range of the data requested (such as the area around the selected location), are sent to the destination. How the destination handles that information is subject to the policies of each provider.
+3. We do not collect personal information or usage information about you through the Software.
+4. External services may stop or change at their providers' discretion, and some functions of the Software may then become unavailable.
+5. If you register the MCP server with an AI application and use it, locations, aggregation results, charts, file paths and other information are passed to that AI application and may be sent to the service of its provider. Use the AI application and its service under the terms of its provider and at your own responsibility.
+
+Article 12 (Support, updates and discontinuation)
+
+1. We have no obligation to provide support, fix defects or provide updates for the Software.
+2. We may change the content of the Software or stop providing it without notice.
+3. We may provide new versions, additional features or other editions of the Software for a fee or under terms different from this Agreement. Those versions or features are subject to the terms that come with them. This Agreement does not give you any right to receive future versions or features free of charge.
+4. Even in the cases of the preceding two paragraphs, you do not lose your right to continue using, under this Agreement, a version that you have already obtained.
+
+Article 13 (Changes to this Agreement)
+
+1. When we change this Agreement, we provide the changed license agreement together with an update and ask for your agreement in accordance with Article 2(3).
+2. In addition to the preceding paragraph, we may change the license agreement that applies to a version you have already obtained in a way that is advantageous to you. We will not make any change that is disadvantageous to you without your consent.
+
+Article 14 (Termination)
+
+1. If you breach this Agreement and do not remedy the breach within a reasonable period after we ask you to do so, we may terminate this Agreement by notice to you, unless the breach is minor. If the breach is material and either cannot be remedied or you clearly refuse to remedy it, we may terminate this Agreement by notice to you without first asking you to remedy it.
+2. You may terminate this Agreement at any time by stopping use of the Software and deleting the Software and all copies of it that you have. Deleting the Software from only some computers, or deleting it temporarily for an update or reinstallation, does not by itself terminate this Agreement.
+3. When this Agreement terminates, you shall delete the Software and all copies of it. You do not need to delete the Output.
+4. Articles 1 and 4, Articles 6 to 10, the preceding paragraph, this paragraph and Articles 17 to 19 survive termination of this Agreement.
+
+Article 15 (Exclusion of anti-social forces)
+
+1. You represent to us that neither you nor, if you are an organization, any of your officers or other persons substantially involved in your management falls under any of the following, and you undertake that none of them will fall under any of them in the future:
+   (1) an organized crime group (boryokudan), a member of an organized crime group, a person for whom five years have not passed since ceasing to be a member of an organized crime group, a quasi-member of an organized crime group, a company related to an organized crime group, a corporate racketeer (sokaiya) or the like, a person engaging in criminal activities under the pretext of social movements or the like, a specialized intellectual crime group or the like, or any other person equivalent to any of these (collectively, "Anti-Social Forces");
+   (2) a person whose management is controlled by, or substantially involves, Anti-Social Forces;
+   (3) a person that uses Anti-Social Forces for the purpose of obtaining an unjust profit or causing damage to a third party;
+   (4) a person that is involved with Anti-Social Forces, such as by providing funds or other benefits to them;
+   (5) a person that has a socially reprehensible relationship with Anti-Social Forces.
+2. You shall not, by yourself or through a third party, make violent demands or unreasonable demands beyond legal responsibility against us, use threatening behavior or violence against us, damage our credibility or obstruct our business by spreading rumors, using fraudulent means or using force, or do anything equivalent to any of these.
+3. If your representation in paragraph 1 is or becomes untrue, or if you breach the preceding paragraph, we may treat it as a material breach that cannot be remedied under Article 14(1) and terminate this Agreement by notice to you without first asking you to remedy it.
+
+Article 16 (Export laws)
+
+1. When you do anything relating to the Software that is subject to export laws, such as taking or sending the Software outside Japan, you shall comply with the Foreign Exchange and Foreign Trade Act and other laws of Japan and with foreign laws that apply to you, and you shall complete any necessary procedures at your own responsibility.
+2. This Article does not permit anything that Article 5 prohibits.
+
+Article 17 (Governing law and jurisdiction)
+
+The formation, validity, performance and interpretation of this Agreement are governed by the laws of Japan. If you are a Consumer, jurisdiction over any dispute relating to this Agreement is determined by law. If you are not a Consumer, the district court or summary court having jurisdiction over the location of our head office, depending on the amount in dispute, has exclusive jurisdiction in the first instance over any dispute relating to this Agreement.
+
+Article 18 (Severability)
+
+If any part of this Agreement is held invalid or unenforceable by law, the remaining parts remain in effect.
+
+Article 19 (Language)
+
+The Japanese version of this Agreement is the original. This English translation is for reference only, and if they differ, the Japanese version prevails.
+
+quattro corporate design Co., Ltd.
