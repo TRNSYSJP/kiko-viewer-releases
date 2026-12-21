@@ -66,9 +66,9 @@ Kiko Viewer（アプリ、MCP サーバー、インストーラー、マニュ�
 
 ### 書き出した気象データを使うとき
 
-書き出した CSV・EPW・`.99` は、気象庁のデータ（メソモデル（MSM））を ArcClimate で加工したものです。報告書や論文など、このデータを使った成果物には、気象庁のデータを加工したものであることを書いてください。記載例です。
+書き出した CSV・EPW・`.99` は、気象庁のデータ（メソモデル（MSM））を ArcClimate で加工したものです。報告書や論文など、このデータを使った成果物には、気象庁のデータを加工したものであることと、加工の主体を書いてください。書き出したデータをさらに加工して使うときは、その加工と主体（例: 〇〇株式会社）も書き足してください。記載例です。
 
-- 気象庁「メソモデル（MSM）」（https://www.data.jma.go.jp/suishin/cgi-bin/catalogue/make_product_page.cgi?id=MesModel）を加工して作成
+- 気象庁「メソモデル（MSM）」（https://www.data.jma.go.jp/suishin/cgi-bin/catalogue/make_product_page.cgi?id=MesModel）を ArcClimate で加工して作成
 
 気象庁のコンテンツは、[公共データ利用規約（第 1.0 版）](https://www.jma.go.jp/jma/kishou/info/coment.html)に従って利用できます。加工したデータを、あたかも気象庁が作成したかのような態様で公表・利用してはいけません。
 
@@ -146,9 +146,9 @@ The main points about distribution: a company or other organization may distribu
 
 ### When you use the exported weather data
 
-The exported CSV, EPW and `.99` files are data of the Japan Meteorological Agency (Meso-Scale Model (MSM)) processed by ArcClimate. In a report, a paper, or any other work that uses this data, state that it is processed data based on JMA data. Example:
+The exported CSV, EPW and `.99` files are data of the Japan Meteorological Agency (Meso-Scale Model (MSM)) processed by ArcClimate. In a report, a paper, or any other work that uses this data, state that it is processed data based on JMA data, and who processed it. If you process the exported data further, also state that processing and who did it (for example, Company YY). Example:
 
-- Based on "Meso-Scale Model (MSM)" (Japan Meteorological Agency) (https://www.jma.go.jp/jma/en/Activities/nwp.html)
+- Based on "Meso-Scale Model (MSM)" (Japan Meteorological Agency) (https://www.jma.go.jp/jma/en/Activities/nwp.html), processed with ArcClimate
 
 JMA content can be used under the [Public Data License (Version 1.0)](https://www.jma.go.jp/jma/en/copyright.html). Do not publish or use the processed data in a way that suggests the JMA created it.
 
