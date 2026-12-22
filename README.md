@@ -1,4 +1,4 @@
-# Kiko Viewer （只今準備中/Coming soon）
+# Kiko Viewer
 
 [日本語](#japanese) | [English](#english)
 
@@ -26,7 +26,7 @@ Kiko Viewer は、地図で選んだ日本の地点の、1 時間ごとの気象
 
 - **地点を選ぶ**: 拡張アメダス相当の地点（841 地点）か、任意の地点を選びます。地形が分かる地図（地理院タイル）に表示し、地点を通る地形の断面も出せます。
 - **気象データを作る**: 選んだ地点の、標準年（1 年分。EA 方式）と複数年（既定は 2011〜2025 年の 15 年分）の気象データを、1 時間ごとに作ります。
-- **チャート**: 概要、気温（暖房期間・冷房期間と最暑日・最寒日つき）、クリモグラフ、パッシブ気候図、日射・太陽（周りの地形つきの太陽位置図）、風、周りの地形（3D）、降水、年ごとの比較。
+- **チャート**: 概要、気温（暖房期間・冷房期間と最暑日・最寒日つき）、クリモグラフ、パッシブ気候図、空気線図、日射・太陽（周りの地形つきの太陽位置図）、風、周りの地形（3D）、降水、年ごとの比較。
 - **書き出す**: ArcClimate の CSV、EnergyPlus などで使う EPW、TRNSYS の Type99 で使う `.99`。
 - **AI アプリから使う（MCP サーバー）**: AI アプリのチャットで頼むだけで、地点の気象データを集計したり、図を描いたり、EPW・`.99` に書き出したりできます。Claude Desktop、Claude Code、Antigravity、ChatGPT デスクトップアプリで使えます。MCP サーバーはお使いの PC の中で動き、Kiko Viewer を起動しておく必要はありません。
 - **.NET のランタイムは要りません。** 画面とマニュアルは日本語・英語です。
@@ -44,7 +44,7 @@ Kiko Viewer は、地図で選んだ日本の地点の、1 時間ごとの気象
 4. **追加タスクの選択** の画面に、この PC で見つかった AI アプリのチェックボックスが出ます。チェックを付けた AI アプリに MCP サーバーを登録します。あとからアプリの **AI アプリに接続** で登録することもできます。
 
 - インストーラーにはコード署名をしていないため、「Windows によって PC が保護されました」（Windows SmartScreen）と表示されることがあります。そのときは **詳細情報** を押し、**実行** を押してください。
-- 新しい版にするときは、新しいインストーラーをそのまま実行します（上書きでインストールします。先にアンインストールする必要はありません）。
+- 新しい版が出ると、アプリを起動したときに知らせます。**更新する** を押すと、新しい版のインストーラーをダウンロードして起動します。新しいインストーラーをダウンロードして、そのまま実行してもかまいません（上書きでインストールします。先にアンインストールする必要はありません）。
 - アンインストールは、Windows の **設定** の **アプリ** で **Kiko Viewer** を選んで行います。
 
 ### 利用条件
@@ -106,7 +106,7 @@ The manual (HTML, English and Japanese) is installed with the application, and o
 
 - **Select a location**: one of the EA-equivalent locations (the 841 locations of the Expanded AMeDAS (EA) Weather Data), or any location. Locations are shown on a map that shows the terrain (GSI Tiles), and a section of the terrain through the location can be shown.
 - **Create weather data**: hourly weather data for the selected location, for a standard year (one year, EA method) and for multiple years (by default, the 15 years from 2011 to 2025).
-- **Charts**: Summary, Temperature (with the heating and cooling periods and the hottest and coldest days), Climograph, Passive climatic chart, Solar radiation and sun (sun path diagram with the surrounding terrain), Wind, Surrounding terrain (3D), Precipitation, and Year-by-year comparison.
+- **Charts**: Summary, Temperature (with the heating and cooling seasons and the hottest and coldest days), Climograph, Passive climatic chart, Psychrometric chart, Solar radiation and sun (sun path diagram with the surrounding terrain), Wind, Surrounding terrain (3D), Precipitation, and Year-by-year comparison.
 - **Export**: the ArcClimate CSV, EPW for EnergyPlus and other programs, and `.99` for TRNSYS Type99.
 - **Use from AI apps (MCP server)**: in the chat of an AI app, ask it to aggregate the weather data of locations, draw charts, or write EPW and `.99` files. Works with Claude Desktop, Claude Code, Antigravity, and the ChatGPT desktop app. The MCP server runs on your PC, and you do not need to start Kiko Viewer.
 - **No .NET runtime required.** The user interface and the manual are in English and Japanese.
@@ -124,7 +124,7 @@ The manual (HTML, English and Japanese) is installed with the application, and o
 4. On the **Select Additional Tasks** screen, check boxes are shown for the AI apps found on the PC. The MCP server is registered with the selected AI apps. You can also register it later with **AI apps** in the application.
 
 - The installer is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info**, and then **Run anyway**.
-- To update to a new version, just run the new installer. It installs over the current version, and you do not need to uninstall first.
+- When a new version is available, the application tells you when you start it. Click **Update** to download and start the new installer. You can also download the new installer and run it yourself. It installs over the current version, and you do not need to uninstall first.
 - To uninstall, select **Kiko Viewer** in **Apps** in Windows Settings.
 
 ### Terms of use
